@@ -28,7 +28,8 @@ All contact buttons (Phone, Viber, Telegram, KakaoTalk, TikTok, Facebook, Email)
 - `styles.css` — styles
 - `main.js` — contact buttons, school detail popup, mobile contact button
 - `contact-config.js` — contact details
-- `assets/` — images and icons
+- `og-image.png` — link preview image (Telegram, Viber, Facebook, Messenger)
+- `favicon.ico`, `assets/` — icons and images
 
 ## Deploy
 
